@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ledgerhand — Paid the moment the work is real</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <nav>
+    <div class="logo">
+      <svg class="logo-mark" viewBox="0 0 40 40" fill="none">
+        <rect x="4"  y="18" width="6" height="16" rx="2" fill="#0F5132"/>
+        <rect x="13" y="10" width="6" height="24" rx="2" fill="#0F5132"/>
+        <rect x="22" y="4"  width="6" height="30" rx="2" fill="#0F5132"/>
+        <rect x="31" y="14" width="6" height="20" rx="2" fill="#0F5132"/>
+      </svg>
+      <span class="logo-word">Ledgerhand</span>
+    </div>
+    <div class="nav-links">
+      <span>How it works</span>
+      <span>Built on Arc</span>
+      <span>Pricing</span>
+    </div>
+    <a class="nav-cta" href="#" id="postBountyNav">Post a bounty</a>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow"><span class="eyebrow-dot"></span> Live on Arc testnet</div>
+      <h1 class="headline">Paid the moment<br>the work is <em>real</em>.</h1>
+      <p class="sub">Ledgerhand verifies contributor work — a tweet, a shipped PR, a completed shift — and pays out in USDC instantly. Gasless. Cross-border. Receipted.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="#" id="postBountyHero">Post a bounty</a>
+        <a class="btn-ghost" href="#demo">See it verify a payout ↓</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg class="hand-hero" viewBox="0 0 200 200" fill="none">
+        <rect class="bar b1" x="20"  y="100" width="28" height="80" rx="6" fill="#0F5132"/>
+        <rect class="bar b2" x="58"  y="60"  width="28" height="120" rx="6" fill="#0F5132"/>
+        <rect class="bar b3" x="96"  y="30"  width="28" height="150" rx="6" fill="#0F5132"/>
+        <rect class="bar b4" x="134" y="72"  width="28" height="108" rx="6" fill="#0F5132"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="problem">
+    <div class="problem-grid">
+      <div class="problem-col before">
+        <span class="problem-label">Before</span>
+        <p>Post a job in Discord. DM your wallet address. Wait three days. Hope they remember. No receipt, no proof, no recourse.</p>
+      </div>
+      <div class="problem-col after">
+        <span class="problem-label">After</span>
+        <p>Submit proof the moment the work is done. An agent verifies it in seconds. USDC lands in your wallet — gasless, receipted, done.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="demo" id="demo">
+    <div class="section-head">
+      <h2>Watch it verify, live.</h2>
+      <p>This is the actual verification flow — not a mockup of one. Click a pending task to see it pay out in real time.</p>
+    </div>
+
+    <div class="demo-panel">
+      <div class="demo-inner" id="demoInner">
+        <div class="demo-row" data-task="tweet" data-amount="12.00" data-title="Post about the Arc launch" data-proof="twitter.com/aki_dev/status/19204...">
+          <div class="demo-task">
+            <div class="task-title">Post about the Arc launch</div>
+            <div class="task-sub">Proof: twitter.com/aki_dev/status/19204...</div>
+          </div>
+          <div class="demo-row-right">
+            <span class="amount">$12.00</span>
+            <span class="status verified"><span class="status-dot"></span>Verified</span>
+          </div>
+        </div>
+
+        <div class="demo-row is-clickable" data-task="mod" data-amount="40.00" data-title="Mod shift — Tues 6–10pm" data-proof="discord activity log, 4h confirmed">
+          <div class="demo-task">
+            <div class="task-title">Mod shift — Tues 6–10pm</div>
+            <div class="task-sub">Proof: discord activity log, 4h confirmed</div>
+          </div>
+          <div class="demo-row-right">
+            <span class="amount">$40.00</span>
+            <span class="status checking"><span class="status-dot"></span>Checking...</span>
+          </div>
+        </div>
+
+        <div class="demo-row is-submittable" data-task="pr" data-amount="8.00" data-title="Docs PR — fix quickstart typo">
+          <div class="demo-task">
+            <div class="task-title">Docs PR — fix quickstart typo</div>
+            <div class="task-sub">No proof submitted yet — click to submit</div>
+          </div>
+          <div class="demo-row-right">
+            <span class="amount">$8.00</span>
+            <span class="status waiting"><span class="status-dot"></span>Awaiting proof</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stack">
+    <div class="section-head">
+      <h2>Built on Arc.</h2>
+      <p>Every payout runs on Circle's stablecoin-native L1 — sub-second settlement, USDC as gas.</p>
+    </div>
+    <div class="stack-grid">
+      <div class="stack-card">
+        <div class="name">Wallets</div>
+        <div class="desc">A payout wallet is created for every contributor automatically — no setup required.</div>
+      </div>
+      <div class="stack-card">
+        <div class="name">Paymaster</div>
+        <div class="desc">Contributors never touch gas. Every claim is sponsored.</div>
+      </div>
+      <div class="stack-card">
+        <div class="name">CCTP</div>
+        <div class="desc">Payouts settle cross-border with no FX friction — one rail, any country.</div>
+      </div>
+      <div class="stack-card">
+        <div class="name">Nanopayments</div>
+        <div class="desc">Pay per outcome — per 1k impressions, per shift-hour, not just in lump sums.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h2>Stop DMing wallet addresses.</h2>
+    <p class="sub">Post your first bounty in under two minutes.</p>
+    <a class="btn-primary" href="#" id="postBountyFooter">Post a bounty</a>
+    <div class="foot-links">
+      <span>Ledgerhand — built for the Arc Programmable Money Hackathon</span>
+      <span>GitHub · Demo video · Deck</span>
+    </div>
+  </footer>
+</div>
+
+<!-- Post-a-bounty modal — project owner defines a task and funds it -->
+<div class="modal-overlay" id="postOverlay">
+  <div class="modal-card">
+    <button class="modal-close" id="postClose" aria-label="Close">&times;</button>
+    <div class="step-label">Post a bounty</div>
+
+    <form id="postForm">
+      <label class="field-label" for="bountyTitle">Task</label>
+      <input class="field-input text-input" type="text" id="bountyTitle" placeholder="e.g. Post a launch thread on X" required>
+
+      <label class="field-label" for="bountyAmount">Reward (USDC)</label>
+      <input class="field-input text-input" type="number" id="bountyAmount" min="1" step="0.01" placeholder="25.00" required>
+
+      <p class="field-hint">Funded instantly from your connected wallet. Contributors pay no gas to claim it.</p>
+      <button type="submit" class="btn-primary submit-btn">Fund &amp; publish bounty</button>
+    </form>
+  </div>
+</div>
+
+<!-- Submit-proof modal — contributor pastes their proof link here -->
+<div class="modal-overlay" id="submitOverlay">
+  <div class="modal-card">
+    <button class="modal-close" id="submitClose" aria-label="Close">&times;</button>
+    <div class="step-label">Submit proof of work</div>
+    <h3 class="submit-title" id="submitTitle">—</h3>
+    <p class="submit-task-sub">Reward: <span class="mono" id="submitReward">—</span> · gasless payout on verification</p>
+
+    <form id="submitForm">
+      <label class="field-label" for="proofLink">Proof link</label>
+      <input class="field-input" type="text" id="proofLink" placeholder="github.com/arc/docs/pull/812" required>
+      <p class="field-hint">Paste the link to your merged PR, live tweet, or activity log.</p>
+      <button type="submit" class="btn-primary submit-btn">Submit for verification</button>
+    </form>
+  </div>
+</div>
+
+<!-- Payout confirmation modal — triggered from the live demo panel -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <div class="step-label" id="stepLabel">Verifying proof</div>
+
+    <div class="hand-stage checking" id="handStage">
+      <div class="burst"></div>
+      <svg class="hand" viewBox="0 0 200 200" fill="none">
+        <rect class="bar b1" x="20"  y="100" width="28" height="80"  rx="6" fill="#C7742C"/>
+        <rect class="bar b2" x="58"  y="60"  width="28" height="120" rx="6" fill="#C7742C"/>
+        <rect class="bar b3" x="96"  y="30"  width="28" height="150" rx="6" fill="#C7742C"/>
+        <rect class="bar b4" x="134" y="72"  width="28" height="108" rx="6" fill="#C7742C"/>
+      </svg>
+    </div>
+
+    <div class="msg" id="msg">Checking...</div>
+    <div class="msg-sub" id="msgSub">This usually takes a few seconds.</div>
+
+    <div class="amount-block" id="amountBlock">
+      <div class="row"><span class="k">Task</span><span class="v" id="rTask">—</span></div>
+      <div class="row"><span class="k">Paid to</span><span class="v">0x4a...9f2c</span></div>
+      <div class="row"><span class="k">Network fee</span><span class="v">$0.00 (sponsored)</span></div>
+      <div class="row total"><span class="k">Amount received</span><span class="v" id="rAmount">—</span></div>
+    </div>
+
+    <button class="replay" id="replayBtn" style="display:none;">Replay</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
