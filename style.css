@@ -361,3 +361,39 @@ footer .sub{ margin: 16px auto 32px; }
   .stack-grid{ grid-template-columns: 1fr 1fr; }
   .nav-links{ display:none; }
 }
+
+@media (max-width: 600px){
+  .wrap{ padding: 0 18px; }
+
+  nav{ padding: 20px 0; }
+  .logo-word{ font-size: 16px; }
+  .nav-cta{ padding: 8px 14px; font-size: 13px; }
+
+  h1.headline{ font-size: 30px; }
+  .sub{ font-size: 15px; }
+  .hero-ctas{ flex-wrap: wrap; row-gap: 10px; }
+
+  .section-head h2{ font-size: 24px; }
+
+  /* Demo panel: give rows room instead of squeezing everything onto one line */
+  .demo-inner{ padding: 16px; }
+  .demo-row{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 16px 8px;
+  }
+  .demo-task{ width: 100%; }
+  .demo-row-right{
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .stack-grid{ grid-template-columns: 1fr; }
+
+  .foot-links{ flex-direction: column; gap: 8px; text-align: left; }
+
+  /* Modals: reclaim padding so nothing runs past the screen edge */
+  .modal-overlay{ padding: 14px; }
+  .modal-card{ padding: 32px 20px 24px; }
+}
